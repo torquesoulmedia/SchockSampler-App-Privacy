@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SchockSampler – Datenschutz / Privacy Policy (DE/EN)</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #111214; --fg: #e8e8ea; --muted: #9a9a9f; --accent: #3a3a3f; --pill: #1c1d20; --pill-active: #e8e8ea; --pill-active-fg: #111214; --link: #d4b15c;
+  }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #f6f3ec; --fg: #1a1a1a; --muted: #5d5a53; --accent: #d6d0c2; --pill: #ebe6da; --pill-active: #1a1a1a; --pill-active-fg: #f6f3ec; --link: #86650f; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 2.5rem 1.25rem 4rem; background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif; line-height: 1.55; }
+  .wrap { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 1.4rem; margin-bottom: 0.25rem; }
+  .updated { color: var(--muted); font-size: 0.85rem; margin-bottom: 1.75rem; }
+  .langs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem; border-bottom: 1px solid var(--accent); padding-bottom: 1.25rem; }
+  .lang-btn { background: var(--pill); color: var(--fg); border: none; border-radius: 999px; padding: 0.45rem 1.1rem; font-size: 0.9rem; cursor: pointer; }
+  .lang-btn.active { background: var(--pill-active); color: var(--pill-active-fg); font-weight: 600; }
+  nav.pages { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem; font-size: 0.9rem; }
+  a { color: var(--link); }
+  section.doc { display: none; }
+  section.doc.active { display: block; }
+  h2 { font-size: 1.05rem; margin-top: 2rem; margin-bottom: 0.5rem; }
+  p { margin: 0 0 1rem; }
+  address { font-style: normal; margin: 0 0 1rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="langs">
+    <button class="lang-btn active" data-lang="de" onclick="showLang('de')">Deutsch</button>
+    <button class="lang-btn" data-lang="en" onclick="showLang('en')">English (UK)</button>
+  </div>
+  <nav class="pages"><a href="index.html">Datenschutz · Privacy</a><a href="terms.html">Nutzungsbedingungen · Terms</a><a href="support.html">Support</a><a href="impressum.html">Impressum · Legal Notice</a></nav>
+
+  <section class="doc active" id="doc-de">
+    <h1>Datenschutzerklärung – SchockSampler</h1>
+    <p class="updated">Stand: 30.11.2026</p>
+
+    <h2>1. Verantwortlicher</h2>
+    <address>
+      Torque Soul Media<br>
+      Inhaber: Steffen Adamczyk<br>
+      Bergstrasse 19<br>
+      35614 Asslar, Deutschland<br>
+      E-Mail: <a href="mailto:torquesoul@icloud.com">torquesoul@icloud.com</a>
+    </address>
+
+    <h2>2. Kurzübersicht</h2>
+    <p>SchockSampler verarbeitet keine personenbezogenen Daten auf Servern des Anbieters. Es gibt keine Cloud-Anbindung des Anbieters, keine Nutzerkonten, kein Tracking und keine Analyse-, Crash-Reporting- oder Werbe-SDKs. Die App stellt keine eigenen Netzwerkverbindungen her; Aufnahme, Analyse, Slicing und Export laufen auf Ihrem Gerät.</p>
+
+    <h2>3. Mikrofon und Audio-Eingänge</h2>
+    <p>Die App greift nur auf das Mikrofon oder ein angeschlossenes Audio-Interface zu, wenn Sie eine Aufnahme oder die Pegelanzeige starten und den Zugriff erlaubt haben. Die Freigabe lässt sich jederzeit in den iOS-Einstellungen widerrufen. Aufnahmen werden ausschließlich lokal gespeichert. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Erfüllung der Kernfunktion der App).</p>
+
+    <h2>4. Dateien, Projekte und Sample-Library</h2>
+    <p>Audiodateien, die Sie importieren, sowie Projekte (Marker, Analysewerte, Einstellungen) liegen im Speicher der App auf Ihrem Gerät. Die Original-Aufnahme wird nie verändert. Ihre Sample-Library legen Sie an einem Ort Ihrer Wahl an: „Auf diesem iPhone“ oder in einem Ordner, den Sie in der Dateien-App ausdrücklich auswählen (der Zugriff wird als Security-Scoped Bookmark lokal gespeichert). Liegt dieser Ordner in iCloud Drive oder bei einem anderen Anbieter, synchronisiert dieser Dienst die Dateien gemäß Ihren iOS-Einstellungen und seinen eigenen Bedingungen; der Anbieter von SchockSampler erhält dabei keine Daten. Die App ändert in diesem Ordner nur ihre eigenen Library-Dateien.</p>
+
+    <h2>5. Analyse auf dem Gerät</h2>
+    <p>Für Tempo, Tonart und Kategorie-Vorschläge nutzt die App eigene Verfahren sowie Apple-Funktionen (MusicUnderstanding, Geräuscherkennung von iOS), die laut Apple auf dem Gerät arbeiten. MusicUnderstanding lässt sich in den Einstellungen abschalten.</p>
+
+    <h2>6. Diagnoseprotokoll</h2>
+    <p>Die App führt standardmäßig ein lokales Protokoll technischer Abläufe (z. B. App-Version, Gerätemodell, iOS-Version, Audio-Eingänge, Dauer und Fehler von Analyse und Export) ohne Audio-Inhalte; Projekt- und Dateinamen werden nur als Kurzkennung vermerkt. Zusätzlich können von iOS bereitgestellte Absturz- und Hängerberichte (MetricKit) lokal abgelegt werden. Das Protokoll verlässt Ihr Gerät nur, wenn Sie unter „Einstellungen → Diagnose“ selbst ein Diagnosepaket erstellen und teilen (z. B. für den Support). Sie können es dort abschalten und löschen.</p>
+
+    <h2>7. Keine Weitergabe an Dritte</h2>
+    <p>Der Anbieter gibt keine Daten aus der App an Dritte weiter, da keine Daten den Anbieter erreichen. Exporte und Diagnosepakete teilen Sie selbst über den iOS-Teilen-Dialog; für den weiteren Umgang ist der jeweilige Empfänger bzw. Dienst verantwortlich.</p>
+
+    <h2>8. Verarbeitung durch Apple</h2>
+    <p>SchockSampler wird als kostenpflichtige App im App Store angeboten (Einmalkauf, kein Abonnement, keine In-App-Käufe). Für Daten, die im Zusammenhang mit Kauf, Bereitstellung oder Betrieb des App Stores anfallen (z. B. Kaufhistorie, Gerätekennungen für die Store-Auslieferung), ist ausschließlich Apple verantwortlich; es gilt die Datenschutzerklärung von Apple. Zahlungs- und Rechnungsdaten erreichen weder die App noch den Anbieter.</p>
+
+    <h2>9. Speicherdauer</h2>
+    <p>Daten bleiben gespeichert, bis Sie Projekte, Aufnahmen, Library-Samples oder das Diagnoseprotokoll löschen oder die App entfernen. Beim Löschen der App wird deren App-Speicher entfernt; eine Library in einem von Ihnen gewählten Ordner bleibt dort erhalten.</p>
+
+    <h2>10. Ihre Rechte</h2>
+    <p>Da SchockSampler keine personenbezogenen Daten beim Anbieter verarbeitet, laufen die meisten Betroffenenrechte (Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch, Datenübertragbarkeit) mangels gespeicherter Daten ins Leere. Für Fragen können Sie sich dennoch jederzeit an die oben genannte Kontaktadresse wenden. Ihnen steht außerdem ein Beschwerderecht bei einer Datenschutzaufsichtsbehörde zu.</p>
+
+    <h2>11. Änderungen dieser Erklärung</h2>
+    <p>Diese Datenschutzerklärung kann bei Bedarf angepasst werden, etwa bei Änderungen der App-Funktionalität. Die jeweils aktuelle Fassung ist über diese Seite abrufbar.</p>
+  </section>
+
+  <section class="doc" id="doc-en">
+    <h1>Privacy Policy – SchockSampler</h1>
+    <p class="updated">Effective: 30 November 2026</p>
+
+    <h2>1. Data Controller</h2>
+    <address>
+      Torque Soul Media<br>
+      Owner: Steffen Adamczyk<br>
+      Bergstrasse 19<br>
+      35614 Asslar, Germany<br>
+      Email: <a href="mailto:torquesoul@icloud.com">torquesoul@icloud.com</a>
+    </address>
+
+    <h2>2. Overview</h2>
+    <p>SchockSampler does not process personal data on the provider’s servers. There is no cloud service run by the provider, no user accounts, no tracking and no analytics, crash-reporting or advertising SDKs. The app makes no network connections of its own; recording, analysis, slicing and export run on your device.</p>
+
+    <h2>3. Microphone and Audio Inputs</h2>
+    <p>The app accesses the microphone or a connected audio interface only when you start a recording or the level meter and have granted access. You can revoke access at any time in iOS Settings. Recordings are stored locally only. The legal basis is Art. 6(1)(b) GDPR (providing the app’s core function).</p>
+
+    <h2>4. Files, Projects and Sample Library</h2>
+    <p>Audio files you import and your projects (markers, analysis values, settings) are kept in the app’s storage on your device. The original recording is never altered. You create your sample library in a place of your choice: “On this iPhone” or a folder you explicitly select in the Files app (access is stored locally as a security-scoped bookmark). If that folder is in iCloud Drive or with another provider, that service syncs the files according to your iOS settings and its own terms; the provider of SchockSampler receives no data. Within that folder the app changes only its own library files.</p>
+
+    <h2>5. On-Device Analysis</h2>
+    <p>For tempo, key and category suggestions the app uses its own methods as well as Apple features (MusicUnderstanding, iOS sound classification) which, according to Apple, run on the device. MusicUnderstanding can be turned off in Settings.</p>
+
+    <h2>6. Diagnostics Log</h2>
+    <p>By default the app keeps a local log of technical events (e.g. app version, device model, iOS version, audio inputs, duration and errors of analysis and export) without any audio content; project and file names are recorded only as short identifiers. Crash and hang reports provided by iOS (MetricKit) may also be stored locally. The log leaves your device only if you create and share a diagnostics package yourself under “Settings → Diagnostics” (e.g. for support). You can turn it off and delete it there.</p>
+
+    <h2>7. No Disclosure to Third Parties</h2>
+    <p>The provider does not pass any data from the app to third parties, because no data reaches the provider. You share exports and diagnostics packages yourself via the iOS share sheet; the respective recipient or service is responsible for any further handling.</p>
+
+    <h2>8. Processing by Apple</h2>
+    <p>SchockSampler is offered as a paid app on the App Store (one-time purchase, no subscription, no in-app purchases). Apple alone is responsible for data arising in connection with purchase, delivery or operation of the App Store (e.g. purchase history, device identifiers for delivery); Apple’s privacy policy applies. Payment and billing data reach neither the app nor the provider.</p>
+
+    <h2>9. Retention</h2>
+    <p>Data remains stored until you delete projects, recordings, library samples or the diagnostics log, or remove the app. Deleting the app removes its storage; a library in a folder you chose remains there.</p>
+
+    <h2>10. Your Rights</h2>
+    <p>As SchockSampler does not process personal data at the provider, most data subject rights (access, rectification, erasure, restriction, objection, portability) have no stored data to apply to. You may nevertheless contact the address above at any time. You also have the right to lodge a complaint with a data protection supervisory authority.</p>
+
+    <h2>11. Changes to this Policy</h2>
+    <p>This privacy policy may be updated as needed, for example when the app’s functionality changes. The current version is always available on this page.</p>
+  </section>
+
+</div>
+
+<script>
+  function showLang(lang) {
+    document.querySelectorAll('section.doc').forEach(function (el) { el.classList.remove('active'); });
+    document.getElementById('doc-' + lang).classList.add('active');
+    document.querySelectorAll('.lang-btn').forEach(function (btn) { btn.classList.toggle('active', btn.dataset.lang === lang); });
+    document.documentElement.lang = lang === 'en' ? 'en-GB' : lang;
+    try { localStorage.setItem('ss-lang', lang); } catch (e) {}
+  }
+  (function () {
+    var saved = null; try { saved = localStorage.getItem('ss-lang'); } catch (e) {}
+    var q = (location.search.match(/lang=(de|en)/) || [])[1];
+    var pref = q || saved || ((navigator.language || 'en').toLowerCase().indexOf('de') === 0 ? 'de' : 'en');
+    showLang(pref);
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SchockSampler – Support (DE/EN)</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #111214; --fg: #e8e8ea; --muted: #9a9a9f; --accent: #3a3a3f; --pill: #1c1d20; --pill-active: #e8e8ea; --pill-active-fg: #111214; --link: #d4b15c;
+  }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #f6f3ec; --fg: #1a1a1a; --muted: #5d5a53; --accent: #d6d0c2; --pill: #ebe6da; --pill-active: #1a1a1a; --pill-active-fg: #f6f3ec; --link: #86650f; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 2.5rem 1.25rem 4rem; background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif; line-height: 1.55; }
+  .wrap { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 1.4rem; margin-bottom: 0.25rem; }
+  .updated { color: var(--muted); font-size: 0.85rem; margin-bottom: 1.75rem; }
+  .langs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 2rem; border-bottom: 1px solid var(--accent); padding-bottom: 1.25rem; }
+  .lang-btn { background: var(--pill); color: var(--fg); border: none; border-radius: 999px; padding: 0.45rem 1.1rem; font-size: 0.9rem; cursor: pointer; }
+  .lang-btn.active { background: var(--pill-active); color: var(--pill-active-fg); font-weight: 600; }
+  nav.pages { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem; font-size: 0.9rem; }
+  a { color: var(--link); }
+  section.doc { display: none; }
+  section.doc.active { display: block; }
+  h2 { font-size: 1.05rem; margin-top: 2rem; margin-bottom: 0.5rem; }
+  p { margin: 0 0 1rem; }
+  address { font-style: normal; margin: 0 0 1rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="langs">
+    <button class="lang-btn active" data-lang="de" onclick="showLang('de')">Deutsch</button>
+    <button class="lang-btn" data-lang="en" onclick="showLang('en')">English (UK)</button>
+  </div>
+  <nav class="pages"><a href="index.html">Datenschutz · Privacy</a><a href="terms.html">Nutzungsbedingungen · Terms</a><a href="support.html">Support</a><a href="impressum.html">Impressum · Legal Notice</a></nav>
+
+  <section class="doc active" id="doc-de">
+    <h1>Support – SchockSampler</h1>
+    <p class="updated">Stand: 30.11.2026</p>
+
+    <h2>Erste Schritte</h2>
+    <p>Projekt anlegen, Audiodatei importieren (WAV, AIFF, CAF, M4A, MP3, FLAC) oder aufnehmen, „Analysieren“, Slices setzen, exportieren oder in die Library sichern. Schnell ein einzelnes Geräusch aufnehmen: „Oneshot Sampler“ auf der Startseite, im Kontrollzentrum oder per Kurzbefehl.</p>
+
+    <h2>Mein Interface zeigt nur 2 Kanäle</h2>
+    <p>iOS liefert die Kanäle, die das Gerät per USB anbietet. Wähle den Eingang erneut aus („Liste aktualisieren“), damit SchockSampler alle Kanäle anfordert. Manche Geräte stellen am iPhone weniger Kanäle bereit als am Computer.</p>
+
+    <h2>Das Tempo ist halb oder doppelt so hoch</h2>
+    <p>Das ist bei Musik oft mehrdeutig. Tippe auf ×2 oder ÷2 bzw. auf „Alternative übernehmen“.</p>
+
+    <h2>Es klickt am Anfang oder Ende eines Slices</h2>
+    <p>Erhöhe Fade-in bzw. Fade-out (Slices → Fades), gern auch je Slice im Slice-Detail.</p>
+
+    <h2>Wird meine Aufnahme verändert?</h2>
+    <p>Nein. Das Original bleibt unverändert; Schnitte, Fades, Gain und Abspiellänge werden erst beim Vorhören und Export angewendet. Auch Start und Ende von Library-Samples sind nur Einstellungen.</p>
+
+    <h2>Wo liegt meine Library?</h2>
+    <p>Beim ersten Öffnen wählst du „Auf diesem iPhone“ (Dateien-App) oder einen Ordner, z. B. in iCloud Drive – dann siehst du die Samples auch am Mac. Ändern unter Einstellungen → Library; die Library zieht mit um, alte Dateien werden erst nach geprüfter Kopie entfernt.</p>
+
+    <h2>Samples in Groove Agent, Battery oder Kontakt</h2>
+    <p>Export als ZIP: ein WAV je Slice (Nummer, Name, Notenname), der Gesamt-Loop mit Slice-Markern und Tempo sowie eine MIDI-Datei. WAVs auf Pads bzw. Zellen ziehen, die MIDI-Datei auf die Instrumentenspur; in Kontakt ordnet „Auto-map“ nach dem Notennamen zu (C3 = MIDI 60).</p>
+
+    <h2>Braucht die App Internet?</h2>
+    <p>Nein. Alles läuft auf dem iPhone, auch die Analyse.</p>
+
+    <h2>Sprache</h2>
+    <p>SchockSampler gibt es auf Deutsch und Englisch. Unter Einstellungen → Sprache öffnet „Sprache ändern“ die iOS-Einstellungen der App.</p>
+
+    <h2>Bei Problemen: Diagnose senden</h2>
+    <p>Einstellungen → Diagnose → „Diagnosepaket erstellen“ → „Teilen“ und per E-Mail schicken. Es enthält kein Audio.</p>
+
+    <h2>Kontakt</h2>
+    <p><a href="mailto:torquesoul@icloud.com">torquesoul@icloud.com</a></p>
+  </section>
+
+  <section class="doc" id="doc-en">
+    <h1>Support – SchockSampler</h1>
+    <p class="updated">Effective: 30 November 2026</p>
+
+    <h2>Getting started</h2>
+    <p>Create a project, import an audio file (WAV, AIFF, CAF, M4A, MP3, FLAC) or record, tap “Analyze”, set slices, export or save to the library. To record a single sound quickly: “Oneshot Sampler” on the home screen, in Control Centre or via Shortcuts.</p>
+
+    <h2>My interface shows only 2 channels</h2>
+    <p>iOS provides the channels the device offers over USB. Select the input again (“Refresh list”) so SchockSampler requests all channels. Some devices offer fewer channels on the iPhone than on a computer.</p>
+
+    <h2>The tempo is half or double</h2>
+    <p>This is often ambiguous in music. Tap ×2 or ÷2, or “Use alternative”.</p>
+
+    <h2>There is a click at the start or end of a slice</h2>
+    <p>Increase the fade-in or fade-out (Slices → Fades), also per slice in the slice detail.</p>
+
+    <h2>Is my recording changed?</h2>
+    <p>No. The original stays unchanged; cuts, fades, gain and play length are applied only when previewing and exporting. The start and end of library samples are settings too.</p>
+
+    <h2>Where is my library?</h2>
+    <p>On first use you choose “On this iPhone” (Files app) or a folder, e.g. in iCloud Drive – then you also see the samples on your Mac. Change it under Settings → Library; the library moves with it, and old files are removed only after a verified copy.</p>
+
+    <h2>Samples in Groove Agent, Battery or Kontakt</h2>
+    <p>Export as ZIP: one WAV per slice (number, name, note name), the full loop with slice markers and tempo, and a MIDI file. Drag the WAVs onto pads or cells and the MIDI file onto the instrument track; in Kontakt, “Auto-map” assigns by note name (C3 = MIDI 60).</p>
+
+    <h2>Does the app need the internet?</h2>
+    <p>No. Everything runs on the iPhone, including the analysis.</p>
+
+    <h2>Language</h2>
+    <p>SchockSampler is available in German and English. Under Settings → Language, “Change language” opens the app’s iOS settings.</p>
+
+    <h2>If something goes wrong: send diagnostics</h2>
+    <p>Settings → Diagnostics → “Create diagnostics package” → “Share” and send it by email. It contains no audio.</p>
+
+    <h2>Contact</h2>
+    <p><a href="mailto:torquesoul@icloud.com">torquesoul@icloud.com</a></p>
+  </section>
+
+</div>
+
+<script>
+  function showLang(lang) {
+    document.querySelectorAll('section.doc').forEach(function (el) { el.classList.remove('active'); });
+    document.getElementById('doc-' + lang).classList.add('active');
+    document.querySelectorAll('.lang-btn').forEach(function (btn) { btn.classList.toggle('active', btn.dataset.lang === lang); });
+    document.documentElement.lang = lang === 'en' ? 'en-GB' : lang;
+    try { localStorage.setItem('ss-lang', lang); } catch (e) {}
+  }
+  (function () {
+    var saved = null; try { saved = localStorage.getItem('ss-lang'); } catch (e) {}
+    var q = (location.search.match(/lang=(de|en)/) || [])[1];
+    var pref = q || saved || ((navigator.language || 'en').toLowerCase().indexOf('de') === 0 ? 'de' : 'en');
+    showLang(pref);
+  })();
+</script>
+</body>
+</html>
